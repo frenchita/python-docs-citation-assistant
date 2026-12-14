@@ -1,0 +1,4 @@
+__pycache__/
+.env
+.indice.sqlite3*
+respuesta.md
